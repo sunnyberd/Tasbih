@@ -3,6 +3,11 @@
 Android versions are published on the [Releases](https://github.com/sunnyberd/Tasbih/releases) page.
 The web app updates by itself; its cache version is noted in brackets.
 
+## 0.30 — 2026-12-04 (web v173)
+
+### Fixed
+- Adding a number by holding the counter ring: if it jumped past the goal (for example 257 + 1306 with a goal of 1000), the ring of the next round stayed empty until the next tap. Now it is filled to the right place at once — for your own goal and for 33 / 66 / 100.
+
 ## 0.29 — 2026-11-22 (web v172)
 
 ### Added
