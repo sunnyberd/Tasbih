@@ -3,6 +3,11 @@
 Android versions are published on the [Releases](https://github.com/sunnyberd/Tasbih/releases) page.
 The web app updates by itself; its cache version is noted in brackets.
 
+## 0.32 — 2026-12-04 (web v175)
+
+### Fixed
+- Your own goal: after subtracting below the start of the current round, the next app start used to reset that start to zero — the ring then looked almost full and the ball sat near the finish (164370 / 166000). Now the app undoes the goal's auto-extension instead, and a round already broken this way is repaired on start (164370 / 165000).
+
 ## 0.31 — 2026-12-04 (web v174)
 
 ### Fixed
