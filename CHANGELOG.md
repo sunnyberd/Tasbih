@@ -3,6 +3,12 @@
 Android versions are published on the [Releases](https://github.com/sunnyberd/Tasbih/releases) page.
 The web app updates by itself; its cache version is noted in brackets.
 
+## 0.31 — 2026-12-04 (web v174)
+
+### Fixed
+- Your own goal with auto-extend: if you added a number, the goal extended (165000 → 166000), and then you subtracted the same number, the goal stayed at 166000 and the ring was empty. Subtracting now undoes the extension, so the goal and the ring return to where they were.
+- Adding a number larger than the auto-extend step (for example +2500 with a step of 1000) now extends the goal by as many steps as needed, so the ring and the next goal stay correct.
+
 ## 0.30 — 2026-12-04 (web v173)
 
 ### Fixed
