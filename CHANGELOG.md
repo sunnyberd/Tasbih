@@ -3,6 +3,16 @@
 Android versions are published on the [Releases](https://github.com/sunnyberd/Tasbih/releases) page.
 The web app updates by itself; its cache version is noted in brackets.
 
+## 0.33 — 2026-12-13 (web v176)
+
+### Added
+- My reminders: the bell next to a reminder switches it between with sound and silent (a silent one still arrives, just quietly). The switch turns the reminder on or off by itself, and tapping the rest of the row opens it for editing.
+- The window of a single prayer and the reminder window close by pulling them down by the top, like "Prayer times". If the window is scrolled, pulling down first scrolls it back to the top.
+
+### Changed
+- These windows open smoother: their content is prepared before they slide in, there is no second blur behind them, and the keyboard no longer pops up by itself when you add a reminder.
+- The "Adhan" button is hidden until adhan recordings are added.
+
 ## 0.32 — 2026-12-04 (web v175)
 
 ### Fixed
