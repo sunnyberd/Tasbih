@@ -12,6 +12,7 @@ The web app updates by itself; its cache version is noted in brackets.
 ### Changed
 - These windows open smoother: their content is prepared before they slide in, there is no second blur behind them, and the keyboard no longer pops up by itself when you add a reminder.
 - The "Adhan" button is hidden until adhan recordings are added.
+- Web (v177): a silent reminder is also silent when it comes as a push notification on the website.
 
 ## 0.32 — 2026-12-04 (web v175)
 
