@@ -3,6 +3,15 @@
 Android versions are published on the [Releases](https://github.com/sunnyberd/Tasbih/releases) page.
 The web app updates by itself; its cache version is noted in brackets.
 
+## 0.34 — 2026-12-13 (web v178)
+
+### Changed
+- The window of a single prayer no longer repeats the Off / Notification buttons — the bell in the "Prayer times" list does that. The sound list is always shown, so you can pick a sound in advance even while the notification is off.
+- New first sound "Off": the prayer notification still arrives, just silently.
+- Under each prayer the list now shows only "Notification" or "No notification" (plus your reminders), without the sound name.
+- "For all prayers" copies the sound only; whether each prayer notifies stays its own bell.
+- In My reminders the bell looks and responds like the prayer bell, and the switch slides smoothly — the window is no longer redrawn on each tap.
+
 ## 0.33 — 2026-12-13 (web v176)
 
 ### Added
